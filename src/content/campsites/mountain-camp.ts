@@ -101,7 +101,7 @@ const mountainCamp: CampsiteConfig = {
       },
       {
         title: "Fangfrischer Fisch",
-        text: "Regenbogenforellen, Lachsforellen und Saiblinge kommen erst kurz vor der Zubereitung aus dem Wasser.",
+        text: "Forellen und Saiblinge kommen erst kurz vor der Zubereitung aus dem Wasser.",
         image: { src: `${IMG}/gallery-a0c44f20d2.webp`, alt: "Frisch zubereitete Forelle im Restaurant Fischteich" },
       },
       {
