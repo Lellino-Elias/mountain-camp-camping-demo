@@ -176,7 +176,7 @@ const mountainCamp: CampsiteConfig = {
       },
       {
         title: "Mit Bus & Bahn",
-        text: "Ab Bahnhof Imst-Pitztal weiter mit dem Pitztaler Bus bis zur Haltestelle Fischteich in Jerzens.",
+        text: "Ab Bahnhof Imst-Pitztal weiter mit dem Pitztaler Bus bis Jerzens.",
       },
       {
         title: "Mit dem Flugzeug",
