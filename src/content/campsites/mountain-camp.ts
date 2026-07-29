@@ -136,10 +136,10 @@ const mountainCamp: CampsiteConfig = {
       {
         name: "Heustadl",
         kind: "Übernachten für bis zu 2 Personen",
-        text: "Im umgebauten Heustadl übernachtest du in den Sommermonaten mit Blick auf den kleinen See.",
+        text: "Im umgebauten Heustadl übernachtest du das ganze Jahr mit Blick auf den kleinen See.",
         image: { src: `${IMG}/activity-a9caab1107.webp`, alt: "Umgebauter Heustadl am See des Mountain Camp" },
         priceFrom: 24,
-        features: ["Bis 2 Personen", "Seeblick", "Nur im Sommer"],
+        features: ["Bis 2 Personen", "Seeblick", "Ganzjährig buchbar"],
       },
     ],
   },
@@ -207,14 +207,14 @@ const mountainCamp: CampsiteConfig = {
       "Sag uns Zeitraum und Personen — Familie Eiter meldet sich persönlich mit deiner Verfügbarkeit.",
     pricesArePlaceholder: false,
     priceNote:
-      "ab-Preise pro Nacht · Stellplätze für 2 Personen · Nebensaison · Strom/Gas nach Verbrauch · zzgl. Ortstaxe € 4 pro Erwachsenem/Nacht",
+      "ab-Preise pro Nacht · Komfortstellplatz für 2 Personen · Zeltplatz pro Person · Nebensaison · Strom/Gas nach Verbrauch · zzgl. Ortstaxe € 4 pro Erwachsenem/Nacht",
     highlight: {
       title: "Eigener Fischteich",
       text: "Angeln, frischer Fisch und ein kleiner See mitten am Platz.",
     },
     categories: [
-      { id: "komfort", label: "Komfortstellplatz", perNight: 36, perExtraGuest: 18 },
-      { id: "zelt", label: "Zeltplatz", perNight: 22, perExtraGuest: 18 },
+      { id: "komfort", label: "Komfortstellplatz", perNight: 36, perExtraGuest: 14 },
+      { id: "zelt", label: "Zeltplatz", perNight: 22, perExtraGuest: 12 },
       { id: "almhuette", label: "Almhüttenbungalow", perNight: 95, perExtraGuest: 25 },
       { id: "panorama", label: "Panoramabungalow", perNight: 65, perExtraGuest: 18 },
       { id: "heustadl", label: "Heustadl (pro Person)", perNight: 24 },
